@@ -1,0 +1,24 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# App builds
+app/build/
+*/build/
+
+# IDE
+.idea/
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+*.ipr
+*.iws
+
+# Misc
+.DS_Store
+captures/
+*.jks
+*.keystore
